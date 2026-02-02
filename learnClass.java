@@ -17,7 +17,7 @@ public class learnClass {
     public static void main(String[] args) {
         System.out.println("C");
         fun1();
-        //fun2();  // this will give error due to being non static function 
+        // fun2();  // this will give error due to being non static function 
         Area.fun1();
         Area.fun2();
     }
